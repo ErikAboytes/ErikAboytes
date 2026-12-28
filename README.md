@@ -41,6 +41,7 @@ Personal finance app with savings goals, reports and recurring payments that are
 - **Backend and data:** PostgreSQL, Supabase, Node.js, FastAPI, SQL Server, MySQL/MariaDB
 - **Testing:** Vitest, Testing Library, Playwright
 - **Tools:** Git, GitHub Actions, Docker, AWS EC2, Linux
+- **AI-assisted development:** Claude Code, Codex, Gemini (basic). I check AI-assisted changes with pull requests, automated tests and continuous integration.
 
 ## Also
 
@@ -60,4 +61,5 @@ Busco crecer como **desarrollador de software junior**.
 - **[Sistema de inventario de equipos de TI](projects/it-inventory.md#en-español):** en producción desde diciembre de 2026. Las reglas de negocio y los permisos viven en PostgreSQL, los datos del Excel se depuraron con Python y tiene 395 pruebas unitarias y de componentes. El código es privado porque es un sistema de la empresa.
 - **[Fake-Radar](https://github.com/Elteclass/Fake-Radar):** detector de noticias falsas hecho en un equipo de 8. [Migré la integración con Gemini al SDK google-genai y agregué búsqueda en Google](https://github.com/Elteclass/Fake-Radar/pull/26) para que un análisis pueda citar fuentes reales.
 - **[Smart Fin](https://github.com/ErikAboytes/Smart-Fin):** aplicación de finanzas personales con metas de ahorro, reportes y pagos recurrentes que se cobran una sola vez al mes. Hecha con React, Express y PostgreSQL, con pruebas sobre una base real.
+- **Desarrollo asistido por IA:** Claude Code, Codex y Gemini (básico). Valido los cambios con pull requests, pruebas automatizadas e integración continua.
 - **1.er lugar en INNOVATEC (noviembre de 2024):** brazo robótico conectado a una base de datos.

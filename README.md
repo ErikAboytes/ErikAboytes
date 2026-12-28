@@ -1,56 +1,64 @@
 # Erik Aboytes
 
-Computer Systems Engineering student at Instituto Tecnológico de Tijuana (graduating December 2026), focused on full-stack web development with **TypeScript, React and PostgreSQL**.
+**Full-stack developer · TypeScript, React, PostgreSQL**
 
-I work as an IT Support Engineering Intern at Grupo TERSA, where I'm building the company's IT equipment inventory system as my professional residency project.
+I'm completing a degree in Computer Systems Engineering at Instituto Tecnológico de Tijuana. At Grupo TERSA, where I'm an IT Support Engineering Intern, I designed, built and deployed the web system that replaced the company's Excel inventory of about 1,500 computers and devices.
+
+I'm looking to grow as a **junior software developer**.
+
+[En español](#en-español) · [erikaboytes118@gmail.com](mailto:erikaboytes118@gmail.com) · Tijuana, Mexico
 
 ## Featured projects
 
-**[IT Equipment Inventory System](https://github.com/ErikAboytes/inventario-ti-tersa)** · React, TypeScript, PostgreSQL (Supabase), Python
+### [IT Equipment Inventory System](projects/it-inventory.md)
 
-Web system that will replace an Excel-based inventory of computer equipment.
-- Role-based access control with Row Level Security.
-- Business rules enforced in the database: trigger-based state transitions, atomic check-outs with row locking, gap-free document numbers and an automatic audit log.
-- Python ETL that cleans and reconciles the legacy Excel data.
-- Printable custody letters, QR labels and mobile QR scanning.
-- 130 unit tests (Vitest), E2E and accessibility tests (Playwright, axe-core).
-- Status: approved for production; deployment to AWS EC2 with Docker underway.
+React · TypeScript · PostgreSQL (Supabase) · Python · Docker · AWS EC2
 
-**[Fake-Radar](https://github.com/Elteclass/Fake-Radar)** · Python, FastAPI, Pydantic, Gemini API
+In production at Grupo TERSA since December 2026. It tracks where each device is, its condition and who has it.
 
-Academic team project (8 members): a fake-news detector with a web app and a Chrome extension. As a backend team member, I [migrated the Gemini integration to the google-genai SDK and enabled Google Search grounding](https://github.com/Elteclass/Fake-Radar/pull/26), so each analysis cites real sources.
+- Business rules and role-based permissions live in PostgreSQL, so a device can't be handed out twice, even by two people at once.
+- A Python pipeline cleaned and reconciled years of Excel records before the move.
+- 395 unit and component tests, plus SQL, end-to-end and accessibility tests.
 
-<!-- Activar cuando Smart-Fin esté corregido:
-**[Smart-Fin](https://github.com/ErikAboytes/Smart-Fin)** · Node.js, Express, PostgreSQL, React
+**[Read the case study](projects/it-inventory.md)** (the code is private because it belongs to a company system).
 
-Personal finance web app: layered REST API with SQL transactions, recurring payments with an idempotent daily job, and reports with charts.
+### [Fake-Radar](https://github.com/Elteclass/Fake-Radar)
+
+Python · FastAPI · Pydantic · Gemini API
+
+Fake-news detector with a web app and a Chrome extension, built by a team of 8 at university. On the backend, I [moved the Gemini integration to the google-genai SDK and added Google Search grounding](https://github.com/Elteclass/Fake-Radar/pull/26), so an analysis can cite real sources.
+
+<!-- Activar cuando se fusione la corrección de Smart-Fin:
+### [Smart Fin](https://github.com/ErikAboytes/Smart-Fin)
+
+React · Node.js · Express · PostgreSQL
+
+Personal finance app with savings goals, reports and recurring payments that are charged only once a month, even if the daily job runs twice. Tested against a real PostgreSQL database.
 -->
 
 ## Tech
 
-- **Languages:** TypeScript, JavaScript, SQL (PostgreSQL), Python, C#
+- **Languages:** TypeScript, JavaScript, SQL, Python, C#
 - **Frontend:** React, TanStack Query, Tailwind CSS, HTML, CSS
-- **Backend & data:** PostgreSQL, Supabase (Auth, RLS, Edge Functions), Node.js, FastAPI, MariaDB
+- **Backend and data:** PostgreSQL, Supabase, Node.js, FastAPI, SQL Server, MySQL/MariaDB
 - **Testing:** Vitest, Testing Library, Playwright
-- **Tools:** Git, GitHub, Vite, Netlify, Linux
+- **Tools:** Git, GitHub Actions, Docker, AWS EC2, Linux
 
-## Contact
+## Also
 
-erikaboytes118@gmail.com · Tijuana, B.C., Mexico
+- **1st place, INNOVATEC (November 2024):** robotic arm connected to a database to automate tasks.
+- **Languages:** Spanish (native), English (B2).
 
 ---
 
 ## En español
 
-Estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Tijuana (egreso en diciembre de 2026), enfocado en desarrollo web full stack con **TypeScript, React y PostgreSQL**.
+**Desarrollador full stack · TypeScript, React, PostgreSQL**
 
-Soy practicante de soporte de TI en Grupo TERSA, donde desarrollo como residencia profesional el sistema de inventario de equipos de cómputo de la empresa.
+Estoy terminando Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Tijuana. En Grupo TERSA, donde soy practicante de ingeniería en soporte de TI, diseñé, desarrollé y puse en producción el sistema web que sustituyó el inventario en Excel de unos 1,500 equipos.
 
-- **[Sistema de inventario de equipos de TI](https://github.com/ErikAboytes/inventario-ti-tersa):**
-  - control de acceso por roles con RLS;
-  - reglas de negocio en la base de datos;
-  - ETL del Excel histórico;
-  - cartas custodia y etiquetas QR;
-  - 130 pruebas unitarias, más pruebas E2E y de accesibilidad.
-  - Estado: aprobado para producción; despliegue en curso en AWS EC2 con Docker.
-- **[Fake-Radar](https://github.com/Elteclass/Fake-Radar):** detector de noticias falsas hecho en un equipo de 8. Mi aporte fue [migrar la integración con Gemini al SDK google-genai, con búsqueda web para citar fuentes reales](https://github.com/Elteclass/Fake-Radar/pull/26).
+Busco crecer como **desarrollador de software junior**.
+
+- **[Sistema de inventario de equipos de TI](projects/it-inventory.md#en-español):** en producción desde diciembre de 2026. Las reglas de negocio y los permisos viven en PostgreSQL, los datos del Excel se depuraron con Python y tiene 395 pruebas unitarias y de componentes. El código es privado porque es un sistema de la empresa.
+- **[Fake-Radar](https://github.com/Elteclass/Fake-Radar):** detector de noticias falsas hecho en un equipo de 8. [Migré la integración con Gemini al SDK google-genai y agregué búsqueda en Google](https://github.com/Elteclass/Fake-Radar/pull/26) para que un análisis pueda citar fuentes reales.
+- **1.er lugar en INNOVATEC (noviembre de 2024):** brazo robótico conectado a una base de datos.

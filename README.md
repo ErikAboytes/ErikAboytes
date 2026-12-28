@@ -2,7 +2,7 @@
 
 **Full-stack developer · TypeScript, React, PostgreSQL**
 
-I'm completing a degree in Computer Systems Engineering at Instituto Tecnológico de Tijuana. At Grupo TERSA, where I'm an IT Support Engineering Intern, I designed, built and deployed the web system that replaced the company's Excel inventory of about 1,500 computers and devices.
+I'm a Computer Systems Engineering graduate from Instituto Tecnológico de Tijuana (all coursework completed in 2026, degree certificate in progress). At Grupo TERSA, where I'm an IT Support Engineering Intern, I designed, built and deployed the web system that replaced the company's Excel inventory of about 1,500 computers and devices.
 
 I'm looking to grow as a **junior software developer**.
 
@@ -53,7 +53,7 @@ Personal finance app with savings goals, reports and recurring payments that are
 
 **Desarrollador full stack · TypeScript, React, PostgreSQL**
 
-Estoy terminando Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Tijuana. En Grupo TERSA, donde soy practicante de ingeniería en soporte de TI, diseñé, desarrollé y puse en producción el sistema web que sustituyó el inventario en Excel de unos 1,500 equipos.
+Soy egresado de Ingeniería en Sistemas Computacionales del Instituto Tecnológico de Tijuana (2026, título en trámite). En Grupo TERSA, donde soy practicante de ingeniería en soporte de TI, diseñé, desarrollé y puse en producción el sistema web que sustituyó el inventario en Excel de unos 1,500 equipos.
 
 Busco crecer como **desarrollador de software junior**.
 

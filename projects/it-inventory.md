@@ -42,7 +42,7 @@ flowchart LR
 - 395 unit and component tests (Vitest, Testing Library).
 - SQL tests for the business rules, run in CI on the same PostgreSQL version as production.
 - End-to-end and WCAG 2.2 AA accessibility tests (Playwright, axe-core).
-- Every change goes through a pull request.
+- Built with AI-assisted development. Every change goes through a pull request and continuous integration.
 
 ## In progress
 
@@ -59,5 +59,5 @@ Sistema web que sustituyó un inventario en Excel de unos 1,500 equipos de cómp
 - **Reglas en la base de datos:** PostgreSQL controla los cambios de estado, las entregas y los folios. Dos personas no pueden entregar el mismo equipo a la vez.
 - **Permisos por fila:** un usuario de consulta no puede escribir, aunque llame directamente a la API.
 - **Migración:** scripts de Python normalizan los datos, reportan lo que no coincide y concilian el resultado con el archivo original.
-- **Calidad:** 395 pruebas unitarias y de componentes, además de pruebas SQL, de punta a punta y de accesibilidad.
+- **Calidad:** 395 pruebas unitarias y de componentes, además de pruebas SQL, de punta a punta y de accesibilidad. Usé desarrollo asistido por IA y validé los cambios con pull requests e integración continua.
 - **En piloto:** un asistente que responde preguntas sobre el inventario. Aún no está en producción.
